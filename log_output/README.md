@@ -4,6 +4,4 @@
 
 `k3d image import log_output`
 
-`kubectl create deployment log-output-dep --image=log_output`
-
-`kubectl edit deployment log-output-dep` (set imagePullPolicy)
+`kubectl apply -f manifests/deployment.yaml`
