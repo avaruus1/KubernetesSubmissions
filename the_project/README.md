@@ -4,6 +4,4 @@
 
 `k3d image import the_project`
 
-`kubectl create deployment the-project-dep --image=the_project`
-
-`kubectl edit deployment the-project-dep` (set imagePullPolicy)
+`kubectl apply -f manifests/deployment.yaml`
