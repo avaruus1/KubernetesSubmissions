@@ -16,3 +16,6 @@ spec:
         - name: the-project
           image: the_project
           imagePullPolicy: IfNotPresent
+          env:
+            - name: PORT
+              value: "8080"

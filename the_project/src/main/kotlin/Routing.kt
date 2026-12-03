@@ -9,12 +9,9 @@ import kotlinx.html.*
 fun Application.configureRouting() {
     routing {
         get("/") {
-            call.respondText("Hello, World!")
-        }
-        get("/html-dsl") {
             call.respondHtml {
                 body {
-                    h1 { +"HTML" }
+                    h1 { +"HELLO FROM KUBERNETES" }
                     ul {
                         for (n in 1..10) {
                             li { +"$n" }
