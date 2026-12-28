@@ -9,3 +9,4 @@
 - [1.3.](log_output/README.md)
 - [1.4.](the_project/README.md)
 - [1.5.](the_project/README.md)
+- [1.6.](the_project/README.md)
