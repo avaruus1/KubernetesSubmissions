@@ -4,4 +4,4 @@
 
 `k3d image import log_output`
 
-`kubectl apply -f manifests/deployment.yaml`
+`kubectl apply -f manifests`
